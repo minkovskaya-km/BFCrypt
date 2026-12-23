@@ -1,0 +1,30 @@
+test_binary (test_bfcrypt.Tests.test_binary) ... ok
+test_boundaries (test_bfcrypt.Tests.test_boundaries) ... ok
+test_damage (test_bfcrypt.Tests.test_damage) ... ok
+test_file (test_bfcrypt.Tests.test_file) ... ok
+test_invalid_length (test_bfcrypt.Tests.test_invalid_length) ... ok
+test_iv (test_bfcrypt.Tests.test_iv) ... ok
+test_key_lengths (test_bfcrypt.Tests.test_key_lengths) ... ok
+test_openssl (test_bfcrypt.Tests.test_openssl) ... ok
+test_text (test_bfcrypt.Tests.test_text) ... ok
+test_trace (test_bfcrypt.Tests.test_trace) ... ok
+test_vectors (test_bfcrypt.Tests.test_vectors) ... ok
+test_wrong_key (test_bfcrypt.Tests.test_wrong_key) ... ok
+test_cli (test_interfaces.Interfaces.test_cli) ... ok
+test_gui (test_interfaces.Interfaces.test_gui) ... ok
+test_keyring_adapter (test_interfaces.Interfaces.test_keyring_adapter) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.452s
+
+OK
+Name           Stmts   Miss  Cover
+----------------------------------
+app.py           132      2    98%
+blowfish.py       39      0   100%
+cli.py            56      4    93%
+constants.py       2      0   100%
+core.py          142      1    99%
+keys.py           26      0   100%
+----------------------------------
+TOTAL            397      7    98%
